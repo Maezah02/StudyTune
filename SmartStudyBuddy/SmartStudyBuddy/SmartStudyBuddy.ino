@@ -36,8 +36,8 @@
 // 1. WIFI SETTINGS
 // ==================================================
 
-const char* ssid = "Baitjaber";
-const char* password = "aarjaber";
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // ==================================================
 // 2. API URLS
@@ -46,8 +46,7 @@ const char* password = "aarjaber";
 const char* weatherURL =
 "https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.0060&current=temperature_2m,weather_code,wind_speed_10m&temperature_unit=celsius";
 
-const char* workerURL =
-"https://orange-pine-4418.mta2152.workers.dev/";
+const char* workerURL =  "YOUR_CLOUDFLARE_WORKER_URL";
 
 // ==================================================
 // 3. BUTTONS
