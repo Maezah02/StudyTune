@@ -1,0 +1,9 @@
+#pragma once
+#include "study.h"
+#include "long_break.h"
+#include "stressed.h"
+#include "paused.h"
+#include "cozy_break.h"
+#include "phone_removed.h"
+#include "short_break.h"
+#include "completed.h"
