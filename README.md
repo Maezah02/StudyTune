@@ -23,7 +23,9 @@ The device uses presence and phone detection, along with AI and real-time weathe
 
 ## Circuit Diagram
 
-![StudyTune Circuit Diagram](studytune-circuit.png)
+<p align="center">
+  <img src="StudyTuneCuircit.png" alt="StudyTune Circuit Diagram" width="500">
+</p>
 
 ## How to Make It
 
